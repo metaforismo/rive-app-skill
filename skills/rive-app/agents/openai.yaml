@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rive App"
+  short_description: "Create, animate, and ship production Rive work"
+  default_prompt: "Use $rive-app to create, animate, validate, and prepare a production-ready Rive experience."
